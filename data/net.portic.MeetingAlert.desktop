@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Meeting Alert
+Name[ca]=Avisos de reunions
+Comment=Avisos de reunions d'Outlook 365 / Teams
+Exec=meeting-alert
+Icon=appointment-soon-symbolic
+Terminal=false
+Categories=Office;Calendar;GTK;
+StartupNotify=false
+X-GNOME-UsesNotifications=true
+X-GNOME-Autostart-enabled=true
+X-GNOME-Autostart-Delay=10
